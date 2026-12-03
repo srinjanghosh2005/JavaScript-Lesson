@@ -1,2 +1,3 @@
 # JavaScript-Lesson
-Learning js from scratch(include mini projects).
+Learning js from scratch
+including mini projects.
