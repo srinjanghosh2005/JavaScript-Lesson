@@ -20,5 +20,16 @@ console.log(hundreds.toLocaleString(' en-IN')); // indian number system
 
 console.log(Math); // object
 console.log(Math.abs(-3)); // 3
-console.log(Math.round(4.3)); 
+console.log(Math.round(4.3)); // 4 
 console.log(Math.ceil(5.3)); // 6
+console.log(Math.floor(4.9)); // 4
+console.log(Math.min(4, 3, 6, 8)); // 3
+
+console.log(Math.random()); // between 0 and 1
+console.log(Math.floor(Math.random()*10) + 1); // starts from 1
+
+const min = 10
+const max = 20
+
+console.log(Math.floor(Math.random() * (max - min + 1)) + min); // starts with 10
+
