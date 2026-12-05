@@ -19,6 +19,6 @@ console.log(hundreds.toLocaleString(' en-IN')); // indian number system
 // ******************* Maths ***********************
 
 console.log(Math); // object
-console.log(Math.abs(-3));
-console.log(Math.round(4.3));
-console.log(Math.abs(-3));
+console.log(Math.abs(-3)); // 3
+console.log(Math.round(4.3)); 
+console.log(Math.ceil(5.3)); // 6
