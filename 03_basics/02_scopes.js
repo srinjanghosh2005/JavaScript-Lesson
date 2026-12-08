@@ -8,12 +8,12 @@ if (true) {
     console.log("INNER: ", a); // 10
     
 }
+
 // console.log(a); // 300
 // console.log(b);
 
 // don't use var => widely spread scope
 // console.log(c); // 30[due to var]
-
 
 
 function one(){
@@ -23,38 +23,38 @@ function one(){
         const website = "youtube"
         console.log(username);
     }
-    // console.log(website);
+    // console.log(website); => cannot be accessed bcs of local scope of variable
 
      two()
 
 }
 
-// one()
+one() // hitesh
+
 
 if (true) {
     const username = "hitesh"
     if (username === "hitesh") {
         const website = " youtube"
-        // console.log(username + website);
+        console.log(username + website);
     }
-    // console.log(website);
+    // console.log(website); => not accessed
 }
 
-// console.log(username);
+// console.log(username); => not accessed
 
 
-// ++++++++++++++++++ interesting ++++++++++++++++++
+// ***************** interesting ******************
 
-
-console.log(addone(5))
+console.log(addone(5)) // 6
 
 function addone(num){
     return num + 1
 }
 
 
+addTwo(5) // Error!! => Hoisting
 
-addTwo(5)
 const addTwo = function(num){
     return num + 2
 }
