@@ -8,9 +8,10 @@ function sayMyName(){
     console.log("A");
     console.log("N");
 }
+sayMyName()
 
-// sayMyName()
-
+//                          [Parameters]
+//                             /    \
 // function addTwoNumbers(number1, number2){
 
 //     console.log(number1 + number2);
@@ -24,8 +25,7 @@ function addTwoNumbers(number1, number2){
 }
 
 const result = addTwoNumbers(3, 5)
-
-// console.log("Result: ", result);
+console.log("Result: ", result); // result => what return from the function, if it doesn't return anything then its "undefined" 
 
 
 function loginUserMessage(username = "sam"){
@@ -36,15 +36,13 @@ function loginUserMessage(username = "sam"){
     return `${username} just logged in`
 }
 
-// console.log(loginUserMessage("hitesh"))
-// console.log(loginUserMessage("hitesh"))
-
+console.log(loginUserMessage("hitesh"))
 
 function calculateCartPrice(val1, val2, ...num1){
     return num1
 }
 
-// console.log(calculateCartPrice(200, 400, 500, 2000))
+console.log(calculateCartPrice(200, 400, 500, 2000)) // [500, 2000]
 
 const user = {
     username: "Srinjan",
@@ -67,5 +65,5 @@ function returnSecondValue(getArray){
     return getArray[1]
 }
 
-// console.log(returnSecondValue(myNewArray));
-console.log(returnSecondValue([200, 400, 500, 1000]));
+console.log(returnSecondValue(myNewArray)); // 400
+console.log(returnSecondValue([200, 400, 500, 1000])); // 400
