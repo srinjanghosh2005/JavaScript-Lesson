@@ -2,41 +2,41 @@
 const isUserloggedIn = true
 const temperature = 41
 
-// if ( temperature === 40 ){
-//     console.log("less than 50");
-// } else {
-//     console.log("temperature is greater than 50");
+if ( temperature === 40 ){
+    console.log("less than 50");
+} else {
+    console.log("temperature is greater than 40");
+}
+
+// <, >, <=, >=, ==, !=, ===(also check datatype), !==
+// if(2 == "2"){
+//     console.log("Execute");
 // }
-
-// console.log("Execute");
-// <, >, <=, >=, ==, !=, ===, !==
-
-// const score = 200
-
-// if (score > 100) {
-//     let power = "fly"
-//     console.log(`User power: ${power}`);
-// }
-
-// console.log(`User power: ${power}`);
+// Output : Execute
 
 
-// const balance = 1000
+const score = 200
+if (score > 100) {
+    let power = "fly"
+    console.log(`User power: ${power}`);
+}
+console.log(`User power: ${power}`); // error: 'power' out of scope
 
-// if (balance > 500) console.log("test"),console.log("test2");
 
-// if (balance < 500) {
-//     console.log("less than 500");
-// } else if (balance < 750) {
-//     console.log("less than 750");
-    
-// } else if (balance < 900) {
-//     console.log("less than 750");
-    
-// } else {
-//     console.log("less than 1200");
+// Short hand notation[try to avoid]
+const balance = 1000
+if (balance > 500) console.log("test"),console.log("test2");
 
-// }
+if (balance < 500) {
+    console.log("less than 500");
+} else if (balance < 750) {
+    console.log("less than 750");    
+} else if (balance < 900) {
+    console.log("less than 750");
+} else {
+    console.log("less than 1200");
+}
+
 
 const userLoggedIn = true
 const debitCard = true

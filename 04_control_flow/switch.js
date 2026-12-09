@@ -1,3 +1,4 @@
+// Basic Syntax
 // switch (key) {
 //     case value:
         
@@ -27,3 +28,7 @@ switch (month) {
         console.log("default case match");
         break;
 }
+
+// if we don't put break statement at line 22 then 
+// the out will print all the later statement without 
+// checking their case(except default).
