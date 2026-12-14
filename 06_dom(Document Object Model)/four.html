@@ -12,6 +12,7 @@
     </ul>
 </body>
 <script>
+    // Try to avoid using innerHTML, it is time consuming bcs in this case traversal of whole ta occurs
     function addLanguage(langName){
         const li = document.createElement('li');
         li.innerHTML = `${langName}`
@@ -20,6 +21,7 @@
     addLanguage("python")
     addLanguage("typescript")
 
+    // Best way to add
     function addOptiLanguage(langName){
         const li = document.createElement('li');
         li.appendChild(document.createTextNode(langName))
@@ -27,7 +29,8 @@
     }
     addOptiLanguage('golang')
 
-    //Edit
+
+    // Edit
     const secondLang = document.querySelector("li:nth-child(2)")
     console.log(secondLang);
     //secondLang.innerHTML = "Mojo"
@@ -35,14 +38,15 @@
     newli.textContent = "Mojo"
     secondLang.replaceWith(newli)
 
-    //edit
+
+    // Edit
     const firstLang = document.querySelector("li:first-child")
     firstLang.outerHTML = '<li>TypeScript</li>'
+
 
     //remove
     const lastLang = document.querySelector('li:last-child')
     lastLang.remove()
-
 
 </script>
 </html>

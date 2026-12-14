@@ -1,4 +1,3 @@
-<!-- Create new element in DOM -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,6 +8,7 @@
 </head>
 <body style="background-color: #212121; color: #fff;">
     <div class="parent">
+        <!-- This is a comment -->
         <div class="day">Monday</div>
         <div class="day">Tuesday</div>
         <div class="day">Wednesday</div>
@@ -26,14 +26,14 @@
     }
 
     parent.children[1].style.color = "orange"
-    console.log(parent.firstElementChild);
-    console.log(parent.lastElementChild);
+    console.log(parent.firstElementChild); // Monday
+    console.log(parent.lastElementChild); // Thrusday
 
     const dayOne = document.querySelector('.day')
-    console.log(dayOne);
+    console.log(dayOne); // Monday
     console.log(dayOne.parentElement);
-    console.log(dayOne.nextElementSibling);
+    console.log(dayOne.nextElementSibling); // Tuesday
 
-    console.log("NODES: ", parent.childNodes);
+    console.log("NODES: ", parent.childNodes); // Nodelist(11), childnode => complex tree structure
 </script>
 </html>
